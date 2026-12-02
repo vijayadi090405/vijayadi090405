@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Vijay Aditya Pinisetti!
+# 👋 Heyaa, I'm Vijay Aditya Pinisetti!
 
 <div align="center">
 

@@ -31,7 +31,7 @@ I'm an **Integrated M.Tech Computer Science student at VIT-AP University** who l
 | 🌊 **[Nautilus](https://github.com/vijayadi090405/nautilus)** | 3D underwater-vehicle design simulator with physics engine, NSGA-II optimiser and ML advisor | React · Three.js · Flask · scikit-learn | [Demo](https://nautilus-v.netlify.app) |
 | 🛒 **[Deal-It](https://github.com/vijayadi090405/deal-it)** | AI shopping assistant that searches, budget-filters and ranks products across 10 Indian retailers | Flask · Gemini · Java · Docker | [Demo](https://deal-it.onrender.com/) |
 | 🗺️ **[TAC & UPF Mapping](https://github.com/vijayadi090405/tac-upf-mapping)** | 5G network map that flags cell sites assigned to the wrong UPF using Haversine distance | Flask · MySQL · Leaflet | – |
-| ⚡ **[Auction AutoBidder](https://github.com/vijayadi090405/auction-autobidder)** | Chrome extension for parallel, timed e-auction bidding across up to 12 worker windows | JavaScript · Manifest V3 | – |
+| ⚡ **[Auction AutoBidder](https://github.com/vijayadi090405/auction-autobidder)** | Chrome extension for parallel, timed e-auction bidding across up to 12 worker windows | JavaScript · Manifest V3 | [Demo](https://auction-autobidder-mock.onrender.com/) |
 | 🔐 **[CRR PassGen](https://github.com/vijayadi090405/crr-passgen)** | NLP research prototype that turns documents and voice notes into password candidates | Flask · Whisper · spaCy · GPT-2 | [Demo](https://crr-passgen.onrender.com/) |
 | ✋ **[ManuGrip](https://github.com/vijayadi090405/manugrip)** | Wearable fingertip pressure monitor for handling fragile manuscripts | ESP8266 · Arduino C++ | – |
 

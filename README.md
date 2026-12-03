@@ -4,7 +4,7 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=620&lines=Integrated+M.Tech+CSE+at+VIT-AP+University;I+build+things+end-to-end+%E2%9A%99%EF%B8%8F;Web+apps+%C2%B7+ESP32+hardware+%C2%B7+AI+integrations;From+idea+%E2%86%92+architecture+%E2%86%92+deployed+product" alt="Typing SVG" /></a>
 
-<a href="www.linkedin.com/in/vijayadi090405"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/vijayadi090405/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/Based%20in-India-FF9933?style=for-the-badge" />
 
 </div>
